@@ -1,0 +1,14 @@
+do{ my $x = {
+       'build_requires' => {
+                             'Module::Build' => '0.4',
+                             'Test::More' => 0
+                           },
+       'conflicts' => {},
+       'recommends' => {},
+       'requires' => {
+                       'Yote::RecordStore' => '0.1',
+                       'perl' => 'v5.16'
+                     },
+       'test_requires' => {}
+     };
+$x; }

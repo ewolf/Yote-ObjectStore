@@ -1,0 +1,62 @@
+{
+   "abstract" : "Yote",
+   "author" : [
+      "Eric Wolf        coyocanid@gmail.com"
+   ],
+   "dynamic_config" : 0,
+   "generated_by" : "Module::Build version 0.4231",
+   "license" : [
+      "perl_5"
+   ],
+   "meta-spec" : {
+      "url" : "http://search.cpan.org/perldoc?CPAN::Meta::Spec",
+      "version" : 2
+   },
+   "name" : "Yote-ObjectStore",
+   "prereqs" : {
+      "build" : {
+         "requires" : {
+            "Module::Build" : "0.4",
+            "Test::More" : "0"
+         }
+      },
+      "runtime" : {
+         "requires" : {
+            "Yote::RecordStore" : "0.1",
+            "perl" : "v5.16.0"
+         }
+      }
+   },
+   "provides" : {
+      "Yote::ObjectStore" : {
+         "file" : "lib/Yote/ObjectStore.pm",
+         "version" : "2.06"
+      },
+      "Yote::ObjectStore::Array" : {
+         "file" : "lib/Yote/ObjectStore/Array.pm"
+      },
+      "Yote::ObjectStore::Cache" : {
+         "file" : "lib/Yote/ObjectStore/Cache.pm"
+      },
+      "Yote::ObjectStore::Caching" : {
+         "file" : "lib/Yote/ObjectStore/Caching.pm"
+      },
+      "Yote::ObjectStore::Hash" : {
+         "file" : "lib/Yote/ObjectStore/Hash.pm"
+      },
+      "Yote::ObjectStore::HistoryLogger" : {
+         "file" : "lib/Yote/ObjectStore/HistoryLogger.pm"
+      },
+      "Yote::ObjectStore::Transfer" : {
+         "file" : "lib/Yote/ObjectStore/Transfer.pm"
+      }
+   },
+   "release_status" : "stable",
+   "resources" : {
+      "license" : [
+         "http://dev.perl.org/licenses/"
+      ]
+   },
+   "version" : "2.06",
+   "x_serialization_backend" : "JSON::PP version 4.06"
+}

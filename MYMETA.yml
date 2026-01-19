@@ -1,0 +1,37 @@
+---
+abstract: Yote
+author:
+  - 'Eric Wolf        coyocanid@gmail.com'
+build_requires:
+  Module::Build: '0.4'
+  Test::More: '0'
+dynamic_config: 0
+generated_by: 'Module::Build version 0.4231, CPAN::Meta::Converter version 2.150010'
+license: perl
+meta-spec:
+  url: http://module-build.sourceforge.net/META-spec-v1.4.html
+  version: '1.4'
+name: Yote-ObjectStore
+provides:
+  Yote::ObjectStore:
+    file: lib/Yote/ObjectStore.pm
+    version: '2.06'
+  Yote::ObjectStore::Array:
+    file: lib/Yote/ObjectStore/Array.pm
+  Yote::ObjectStore::Cache:
+    file: lib/Yote/ObjectStore/Cache.pm
+  Yote::ObjectStore::Caching:
+    file: lib/Yote/ObjectStore/Caching.pm
+  Yote::ObjectStore::Hash:
+    file: lib/Yote/ObjectStore/Hash.pm
+  Yote::ObjectStore::HistoryLogger:
+    file: lib/Yote/ObjectStore/HistoryLogger.pm
+  Yote::ObjectStore::Transfer:
+    file: lib/Yote/ObjectStore/Transfer.pm
+requires:
+  Yote::RecordStore: '0.1'
+  perl: v5.16.0
+resources:
+  license: http://dev.perl.org/licenses/
+version: '2.06'
+x_serialization_backend: 'CPAN::Meta::YAML version 0.018'
