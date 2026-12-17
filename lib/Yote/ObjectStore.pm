@@ -678,7 +678,7 @@ sub copy_store {
 =head1 COPYRIGHT AND LICENSE
 
        Copyright (c) 2012 - 2020 Eric Wolf. All rights reserved.  This program is free software; you can redistribute it and/or modify it
-       under the same terms as Perl itself.
+       under the terms of the Artistic License 2.0.
 
 =head1 VERSION
        Version 2.13  (Feb, 2020))
